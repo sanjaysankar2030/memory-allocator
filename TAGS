@@ -1,0 +1,30 @@
+
+e:/Projects/C_Projects/main.c,551
+#define HEAP_CAP 5,65
+#define HEAP_ALLOCED_CHUNK_CAP 6,90
+  void *start;start9,146
+  size_t size;10,162
+}HeapChunk;HeapChunk11,178
+  size_t count;14,210
+  HeapChunk chunk[chunk15,227
+}ChunkList;ChunkList16,271
+char heap[heap18,286
+size_t heap_size 19,313
+ChunkList allocedChunks=20,336
+ChunkList freedChunks=21,366
+int chunkListFind(23,396
+int chunkListRemove(28,532
+int chunkListInsert(33,656
+void *heapAlloc(heapAlloc38,842
+void heapDumpAllocedChunks(57,1290
+void heapFree(68,1599
+void heapCollect(72,1690
+int main(76,1778
+
+e:/Projects/C_Projects/Makefile,21
+build 1,0
+run 3,34
+
+e:/Projects/C_Projects/TAGS,0
+
+e:/Projects/C_Projects/main.exe,0
