@@ -40,11 +40,12 @@ void *heapAlloc(size_t size){
     assert(heap_size + size <= HEAP_CAP);
     void *ptr = heap+heap_size;
     heap_size += size;
-    chunkListInsert(&allocedChunks, ptr);
+    chunkListInsert(&allocedChunks, ptr,size);
     const HeapChunk chunk ={
       .start = ptr,
       .size = size,
     };
+    /* assert(heap_allocated_size < HEAP_ALLOCED_CHUNK_CAP); */
     assert(heap_allocated_size < HEAP_ALLOCED_CHUNK_CAP);
     heapAllocedChunk[heap_allocated_size++] = chunk;
   
