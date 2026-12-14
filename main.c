@@ -80,7 +80,8 @@ int main(void){
   void *test = heapAlloc(2);
   heapDumpAllocedChunks();
   heapFree(test);
-
+  uintptr_t prt ;
+  printf("%p",prt);
   return 0;
 }
 
